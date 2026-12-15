@@ -1,19 +1,19 @@
 {
-    "version": "0.124.0",
+    "version": "0.124.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/raystack/frontier/releases/download/v0.124.0/frontier_Windows_x86_64.zip",
+            "url": "https://github.com/raystack/frontier/releases/download/v0.124.1/frontier_Windows_x86_64.zip",
             "bin": [
                 "frontier.exe"
             ],
-            "hash": "25ab97c454492ac9d0ca408f91048e8ca3e3100b6734bfca0b789ecbbeedb706"
+            "hash": "517dc7739fd749bb2d392d2054cdfbf530e0983cdba3fecde27b621bbb376ea4"
         },
         "arm64": {
-            "url": "https://github.com/raystack/frontier/releases/download/v0.124.0/frontier_Windows_arm64.zip",
+            "url": "https://github.com/raystack/frontier/releases/download/v0.124.1/frontier_Windows_arm64.zip",
             "bin": [
                 "frontier.exe"
             ],
-            "hash": "8263550eb1afce883334dc07557323499063305ec8171021c771ee95299c7967"
+            "hash": "7bb65bdbe762207866e738b22bde71dcfc129f393d8936366507c65934b01103"
         }
     },
     "homepage": "https://github.com/raystack/frontier",
